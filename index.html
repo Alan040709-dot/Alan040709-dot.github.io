@@ -3,195 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alan Abdullayev | Finance Student</title>
-  <style>
-    :root {
-      --primary: #1b365d;
-      --accent: #c59b27;
-      --bg: #f8f9fa;
-      --card-bg: #ffffff;
-      --text-main: #1f2937;
-      --text-muted: #4b5563;
-      --border: #e5e7eb;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text-main);
-      line-height: 1.6;
-      padding: 2rem 1rem;
-    }
-
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      background-color: var(--card-bg);
-      border-radius: 12px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-      border: 1px solid var(--border);
-      overflow: hidden;
-    }
-
-    header {
-      background-color: var(--primary);
-      color: #ffffff;
-      padding: 3rem 2.5rem;
-      border-bottom: 4px solid var(--accent);
-    }
-
-    header h1 {
-      font-size: 2.25rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      font-size: 1.125rem;
-      color: #e2e8f0;
-      font-weight: 400;
-    }
-
-    main {
-      padding: 2.5rem;
-    }
-
-    section {
-      margin-bottom: 2.5rem;
-    }
-
-    section:last-child {
-      margin-bottom: 0;
-    }
-
-    h2 {
-      font-size: 1.25rem;
-      color: var(--primary);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 1rem;
-      padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--bg);
-    }
-
-    .about-text {
-      color: var(--text-muted);
-      font-size: 1.05rem;
-    }
-
-    .highlights {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .card {
-      background-color: var(--bg);
-      padding: 1.25rem;
-      border-radius: 8px;
-      border-left: 3px solid var(--primary);
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      color: var(--text-main);
-      margin-bottom: 0.4rem;
-    }
-
-    .card p {
-      font-size: 0.925rem;
-      color: var(--text-muted);
-    }
-
-    .contact-box {
-      background-color: var(--bg);
-      padding: 1.5rem;
-      border-radius: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .contact-box p {
-      color: var(--text-muted);
-      font-size: 1rem;
-    }
-
-    .email-link {
-      display: inline-block;
-      background-color: var(--primary);
-      color: #ffffff;
-      text-decoration: none;
-      padding: 0.65rem 1.25rem;
-      border-radius: 6px;
-      font-weight: 500;
-      font-size: 0.95rem;
-      transition: background-color 0.2s ease;
-    }
-
-    .email-link:hover {
-      background-color: #12243f;
-    }
-
-    footer {
-      text-align: center;
-      padding: 1.25rem;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      border-top: 1px solid var(--border);
-    }
-
-    @media (max-width: 600px) {
-      header, main {
-        padding: 1.75rem 1.5rem;
-      }
-
-      header h1 {
-        font-size: 1.85rem;
-      }
-    }
-  </style>
+  <title>Alan Abdullayev | Home</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header>
+      <nav class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+      </nav>
       <h1>Alan Abdullayev</h1>
       <p>Finance Student at KIMEP University &bull; Bang College of Business</p>
     </header>
 
     <main>
       <section id="about">
-        <h2>About Me</h2>
+        <h2>Welcome</h2>
         <p class="about-text">
-          I am currently pursuing a degree in Finance at the Bang College of Business, KIMEP University in Almaty. My studies focus on corporate finance, investment analysis, and financial markets. Outside the classroom, I am passionate about emerging fintech trends in Central Asia, equity valuation, and quantitative financial modeling.
+          I am a finance student at KIMEP University Bang College of Business. Welcome to my personal website. Use the navigation menu above to learn more about my background and my work.
         </p>
-      </section>
-
-      <section id="highlights">
-        <h2>Skills &amp; Experience</h2>
-        <div class="highlights">
-          <div class="card">
-          </div>
-          <div class="card">
-          </div>
-          <div class="card">
-          </div>
-        </div>
       </section>
 
       <section id="contact">
         <h2>Contact</h2>
         <div class="contact-box">
-          <p>Interested in finance internships, projects, or networking? Feel free to reach out.</p>
+          <p>Get in touch with me via email.</p>
           <a href="mailto:alan.abdullayev@kimep.kz" class="email-link">alan.abdullayev@kimep.kz</a>
         </div>
       </section>
@@ -199,10 +37,6 @@
 
     <footer>
       &copy; 2026 Alan Abdullayev &bull; Almaty, Kazakhstan
-    </footer>
-  </div>
-</body>
-</html>
     </footer>
   </div>
 </body>
